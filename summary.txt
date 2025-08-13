@@ -1,0 +1,8 @@
+Total unique claims processed: 0
+Approved: 0
+Escalated: 0
+Rejected: 0
+Suspicious detected: 0
+Total amount paid: 0
+Average attempts per claim: 0.00
+Total wall-clock ms: 21
